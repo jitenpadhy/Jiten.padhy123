@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service definition for sales'
+define service ZJIT_SERVD_SALES_APP {
+  expose ZJIT_icds_SO;
+  expose ZJIT_ICDS_SOIT;
+  expose zjit_icds_prod;
+  expose zjit_icds_cust;
+}
